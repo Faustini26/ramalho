@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+:root { color-scheme: dark; }
+html, body, #root { height: 100%; margin: 0; }
+body {
+  background: #0b1f14;
+  color: #f4f7f2;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  -webkit-tap-highlight-color: transparent;
+  overscroll-behavior: none;
+  user-select: none;
+}
+.pitch {
+  background:
+    repeating-linear-gradient(0deg, #0f2f1c 0 48px, #12381f 48px 96px);
+}
